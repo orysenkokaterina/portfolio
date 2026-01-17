@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dovednosti - Kateřina Orysenko</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <button class="menu-toggle">☰</button>
+    <nav>
+        <ul>
+            <li><a href="index.html">O mně</a></li>
+            <li><a href="skills.html">Dovednosti</a></li>
+            <li><a href="gallery.html">Fotky</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="form.html">Formulář</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section id="dovednosti">
+    <div class="center-box">
+        <h1>DOVEDNOSTI</h1>
+        <div class="skills-container">
+            <div class="skill-box">
+                <h2>Programování & Technologie</h2>
+                <p>HTML, CSS, C#, ECDL M2–M7. Tvorba webů a aplikací.</p>
+            </div>
+            <div class="skill-box">
+                <h2>Sport & Aktivní život</h2>
+                <p>Posilovna, tenis, brusle. Vedení zdravého životního stylu.</p>
+            </div>
+            <div class="skill-box">
+                <h2>Vaření & Kreativita</h2>
+                <p>Pečení, zdravé pokrmy, experimenty s recepty a chutěmi.</p>
+            </div>
+        </div>
+        <table class="skill-table">
+            <tr><th>Dovednost</th><th>Úroveň</th></tr>
+            <tr><td>HTML & CSS</td><td>Pokročilá</td></tr>
+            <tr><td>C#</td><td>Střední</td></tr>
+            <tr><td>Sportovní dovednosti</td><td>Pokročilá</td></tr>
+            <tr><td>Vaření</td><td>Pokročilá</td></tr>
+        </table>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Kateřina Orysenko | Pololetní projekt</p>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => { nav.classList.remove('active'); });
+});
+</script>
+</body>
+</html>

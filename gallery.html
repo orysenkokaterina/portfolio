@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fotky - Kateřina Orysenko</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <button class="menu-toggle">☰</button>
+    <nav>
+        <ul>
+            <li><a href="index.html">O mně</a></li>
+            <li><a href="skills.html">Dovednosti</a></li>
+            <li><a href="gallery.html">Fotky</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="form.html">Formulář</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section id="fotky">
+<div class="center-box">
+<h1>FOTKY</h1>
+<div class="gallery">
+        <div class="gallery-item">
+            <a href="pics/foto1.png" target="_blank">
+                <img src="pics/foto1.png" alt="Dvě slečny usmívající se do kamery">
+            </a>
+        </div>
+        <div class="gallery-item">
+            <a href="pics/foto2.png" target="_blank">
+                <img src="pics/foto2.png" alt="Dívka u řeky během zapadajícího Slunce">
+            </a>
+        </div>
+        <div class="gallery-item">
+            <a href="pics/foto3.png" target="_blank">
+                <img src="pics/foto3.png" alt="Dívka u moře otočená zády ke kameře">
+            </a>
+        </div>
+        <div class="gallery-item">
+            <a href="pics/foto4.png" target="_blank">
+                <img src="pics/foto4.png" alt="Dvě nádoby, v jedné špagety, v druhé boloňská omáčka">
+            </a>
+        </div>
+        <div class="gallery-item">
+            <a href="pics/foto5.png" target="_blank">
+                <img src="pics/foto5.png" alt="Osmažený hovězí steak s volským vokem, cherry rajčaty, borůvkami, kiwi a avokádem">
+            </a>
+        </div>
+        <div class="gallery-item">
+            <a href="pics/foto6.png" target="_blank">
+                <img src="pics/foto6.png" alt="Domácí burgery">
+            </a>
+        </div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Kateřina Orysenko | Pololetní projekt</p>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => { nav.classList.remove('active'); });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulář - Kateřina Orysenko</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <button class="menu-toggle">☰</button>
+    <nav>
+        <ul>
+            <li><a href="index.html">O mně</a></li>
+            <li><a href="skills.html">Dovednosti</a></li>
+            <li><a href="gallery.html">Fotky</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="form.html">Formulář</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section id="formular">
+    <div class="center-box">
+        <h1>NAPIŠTE MI</h1>
+       <form action="https://getform.io/f/anlkeqna" method="POST">
+
+    <div class="form-group">
+        <label for="name">Jméno a příjmení</label>
+        <input type="text" id="name" name="name" placeholder="Vaše jméno a příjmení" required>
+    </div>
+
+    <div class="form-group">
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="Váš E-mail" required>
+    </div>
+
+    <div class="form-group">
+        <label for="phone">Telefon</label>
+        <input type="tel" id="phone" name="phone" placeholder="Váš telefon" required>
+    </div>
+
+    <div class="form-group">
+        <label for="date">Datum</label>
+        <input type="date" id="date" name="date" required>
+    </div>
+
+    <div class="form-group">
+        <label for="msg">Zpráva</label>
+        <textarea id="msg" name="msg" rows="5" placeholder="Zde napište svou zprávu..." required></textarea>
+    </div>
+
+    <div class="form-group">
+        <label for="topic">Téma zprávy</label>
+        <select id="topic" name="topic" required>
+            <option value="">--Vyberte--</option>
+            <option value="dotaz">Dotaz</option>
+            <option value="spoluprace">Spolupráce</option>
+            <option value="jine">Jiné</option>
+        </select>
+    </div>
+
+   <div class="form-group">
+    <label>Preferovaný kontakt:</label>
+    <div class="inline-inputs">
+        <label>
+            <input type="radio" name="contact_method" value="email" checked>
+            E-mail
+        </label>
+        <label>
+            <input type="radio" name="contact_method" value="phone">
+            Telefon
+        </label>
+    </div>
+</div>
+
+<div class="form-group">
+    <label>Souhlas s podmínkami:</label>
+    <div class="inline-inputs">
+        <label>
+            <input type="checkbox" name="consent" required>
+            Souhlasím se zpracováním osobních údajů
+        </label>
+    </div>
+</div>
+
+
+    <button type="submit" class="btn form-btn">Odeslat</button>
+</form>
+
+
+    </div>
+</section>
+
+
+
+</main>
+
+<footer>
+<p>&copy; 2026 Kateřina Orysenko | Pololetní projekt</p>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => { nav.classList.remove('active'); });
+});
+</script>
+</body>
+</html>

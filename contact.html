@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kontakt - Kateřina Orysenko</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <button class="menu-toggle">☰</button>
+    <nav>
+        <ul>
+            <li><a href="index.html">O mně</a></li>
+            <li><a href="skills.html">Dovednosti</a></li>
+            <li><a href="gallery.html">Fotky</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="form.html">Formulář</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section id="kontakt">
+<div class="center-box">
+<h1>KONTAKT</h1>
+<div class="contact-container">
+<div class="contact-info">
+<h2>Kontaktní údaje</h2>
+<p><strong>Kateřina Orysenko</strong></p>
+<p>Dr. M. Horákové 423/17</p>
+<p>460 01 Liberec</p>
+<p>Email: katerinaorysenko@gmail.com</p>
+<p>Telefon: +420 702 972 291</p>
+</div>
+<div class="map-container">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2523.726222340503!2d15.051370576423047!3d50.76210997165326!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4709369c89f84f89%3A0x46963a8108a391e0!2zMTcsIERyLiBNLiBIb3LDoWtvdsOpIDQyMywgNDYwIDAxIExpYmVyZWMtUGVyxaF0w71u!5e0!3m2!1sen!2scz!4v1768681022080!5m2!1sen!2scz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2026 Kateřina Orysenko | Pololetní projekt</p>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => { nav.classList.remove('active'); });
+});
+</script>
+</body>
+</html>

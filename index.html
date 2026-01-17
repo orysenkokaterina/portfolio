@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osobní portfolio - O mně</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <button class="menu-toggle">☰</button>
+    <nav>
+        <ul>
+            <li><a href="index.html">O mně</a></li>
+            <li><a href="skills.html">Dovednosti</a></li>
+            <li><a href="gallery.html">Fotky</a></li>
+            <li><a href="contact.html">Kontakt</a></li>
+            <li><a href="form.html">Formulář</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+<section id="omne">
+    <div class="center-box">
+        <h1>O MNĚ</h1>
+        <p>Jmenuji se Kateřina Orysenko, je mi 17 let a studuji obor programování na Střední škole aplikované kybernetiky v Hradci Králové. Ve volném čase se věnuji sportu, vaření, technologii a trávím čas s rodinou a kamarády. Jsem komunikativní, přátelská a ráda se učím nové věci. Mým cílem je propojit kreativitu a technické dovednosti při práci na zajímavých projektech.</p>
+        <ul>
+            <li>Studium: Střední škola aplikované kybernetiky</li>
+            <li>Věk: 17 let</li>
+            <li>Koníčky: sport, vaření, technologie, webdesign</li>
+            <li>Osobní kvality: komunikativní, kreativní, trpělivá</li>
+        </ul>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>&copy; 2026 Kateřina Orysenko | Pololetní projekt</p>
+</footer>
+
+<script>
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => { nav.classList.toggle('active'); });
+document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => { nav.classList.remove('active'); });
+});
+</script>
+</body>
+</html>
